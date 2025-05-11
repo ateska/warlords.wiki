@@ -31,7 +31,7 @@ This image serves as the strategic view of the game map used during gameplay.
 +---+---+---+---+---+---+---+---+
 ```
 
-* The first byte (low byte) likely encodes movement cost, restrictions, or ownership flags.
+* The first byte (low byte) likely encodes movement cost, restrictions, etc.
 * The second byte (high byte) contains the tile ID.
 * Graphical tiles are 40×40 pixels and are mapped to tiles from the file `PICTS/SCENERY.PCK`.
 
