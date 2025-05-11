@@ -32,7 +32,7 @@ From `dosbox-x` - extracting the palette from VGA card using a debugger.
 The command is defined [here](https://github.com/joncampbell123/dosbox-x/blob/110759808842d064c4cb324204ab281af26fd4b5/src/debug/debug.cpp#L3186C30-L3186C36).
 
 ```
-VGA DACPLT
+VGA DACPAL
 
 VGA DAC info: bits=6 pel_mask=ffh pel_index[RGB]=00h
 state=01h write_index=01h read_index=00h first_changed=256
