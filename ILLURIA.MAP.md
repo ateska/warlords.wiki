@@ -15,7 +15,7 @@ There is also a bitmap file, `PICTS/STRAT.PCK`, that contains a visual represent
 Once cropped from its decorative border, the dimensions of this bitmap are:
 
 * Width: 218 pixels (109 tiles × 2)
-*  Height: 156 pixels (1:1 ratio with tile rows)
+* Height: 156 pixels (1:1 ratio with tile rows)
 
 This image serves as the strategic view of the game map used during gameplay.
 
@@ -41,7 +41,7 @@ _Note_ †: Tile ID `0x00` is visually identical to tile ID `0x80` (both are pla
 The only values in the first byte are:
 
 * `0x00` / `0bx0000_0000`
-* '0x07` / `0bx0000_0111`
+* `0x07` / `0bx0000_0111`
 * `0x17` / `0bx0001_0111`
 * `0x27` / `0bx0010_0111`
 
