@@ -5,7 +5,7 @@
 * Colors: 16 (palette)
 * Palette: RGB 0..63 each color component
 
-![VGA Planar mode](https://github.com/user-attachments/assets/1726bf26-ed15-4946-95f1-7975ef6dbccc)
+![VGA Planar mode](https://github.com/user-attachments/assets/f12cd7a4-896b-4b41-8a4e-02e3c65f6115)
 
 
 ## Initialization
