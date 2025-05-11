@@ -15,7 +15,11 @@ I had to push one fix to Spice86: https://github.com/OpenRakis/Spice86/pull/1177
 
 Installation:
 
-The tool must be cloned locally and compiled by `dotnet` (`dotnet build`).
+The tool must be cloned locally and compiled by `dotnet` (you must install one):
+
+```
+dotnet build
+```
 
 Execution:
 
