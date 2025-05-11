@@ -31,3 +31,31 @@ Spice86/src/Spice86/bin/Debug/net8.0/Spice86 \
     --VerboseLogs \
     -e /Applications/Warlords.app/Contents/Resources/game/WARLORDS.EXE
 ```
+
+
+### [dosbox-x](https://dosbox-x.com)
+
+DOSBox-X is an open-source DOS emulator for running DOS applications and games.
+
+The Warlords game runs nicely.
+
+Execution:
+
+Run `dosbox-x` from the terminal!
+It enables the Debugger - I discovered this quite late in the process.
+I used it to dump the palette from VGA.
+
+```
+/Applications/dosbox-x.app/Contents/MacOS/dosbox-x
+```
+
+Then in the DOS:
+
+```
+MOUNT C /Applications/Warlords.app/Contents/Resources/game/
+C:
+WARLORDS.EXE
+```
+
+To start debugging, use Menu to "Start DOSBox-X Debugger" (must be launched from the terminal).
+
