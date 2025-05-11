@@ -9,6 +9,8 @@ The game map of Warlords is stored in the file `ILLURIA.MAP`.
 
 This layout results in a total of 156 × 109 = 17,004 tiles, matching the file size of 34,008 bytes.
 
+![ILLURIA](https://github.com/user-attachments/assets/22461b4a-f324-4caa-b68d-7eed7784905e)
+
 ## Game map as an image
 
 There is also a bitmap file, `PICTS/STRAT.PCK`, that contains a visual representation of the game map as rendered on screen.
