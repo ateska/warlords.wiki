@@ -11,5 +11,10 @@ This layout results in a total of 156 × 109 = 17,004 tiles, matching the file s
 
 ## Game map as an image
 
-There is also bitmap file `PICTS/STRAT.PCK` that contain an image of the game map that is rendered onto the screen.
-The dimension of this bitmap (once cropped from the border) is: 218 width (= 109*2) and 156 (= 156).
+There is also a bitmap file, `PICTS/STRAT.PCK`, that contains a visual representation of the game map as rendered on screen.
+Once cropped from its decorative border, the dimensions of this bitmap are:
+
+* Width: 218 pixels (109 tiles × 2)
+*  Height: 156 pixels (1:1 ratio with tile rows)
+
+This image serves as the strategic view of the game map used during gameplay.
