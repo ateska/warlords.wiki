@@ -24,7 +24,9 @@ There is a different palette for:
 - ... ? 
 
 
-From `dosbox-x`:
+From `dosbox-x` - extracting the palette from VGA card using a debugger.
+
+The command is defined [here](https://github.com/joncampbell123/dosbox-x/blob/110759808842d064c4cb324204ab281af26fd4b5/src/debug/debug.cpp#L3186C30-L3186C36).
 
 ```
 VGA DACPLT
@@ -46,3 +48,4 @@ VGA DAC palette (RGB):
 ...
 ```
 
+The game uses entries from 00 (0..7) and then from 10 (8..15).
