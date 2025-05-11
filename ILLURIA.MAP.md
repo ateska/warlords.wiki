@@ -20,18 +20,20 @@ Once cropped from its decorative border, the dimensions of this bitmap are:
 This image serves as the strategic view of the game map used during gameplay.
 
 
-## Tile
+## Tile Format
 
 ```
-  8   7   6   5   4   3   2   1
+  7   6   5   4   3   2   1   0
 +---+---+---+---+---+---+---+---+
-|   |   |   |   |   |   |   |   |  1st byte
+|   |   |   |   |   |   |   |   |  ← 1st byte (low byte)
 +---+---+---+---+---+---+---+---+
-| 1†|       Tile Id             |  2nd byte, contains a tile ID
+| 1†|       Tile Id             |  ← 2nd byte (high byte)
 +---+---+---+---+---+---+---+---+
 ```
 
-_Note_ †: Tile ID `0x00` is apparently  equal to Tile ID `0x80`, both being plain grass. The `0x00` tile is the only tile with 8th bit of 2nd byte set to 0.
+* The first byte (low byte) likely encodes movement cost, restrictions, or ownership flags.
+* The second byte (high byte) contains the tile ID.
+* Graphical tiles are 40×40 pixels and are mapped to tiles from the file `PICTS/SCENERY.PCK`.
 
-Tile ID can be directly mapped to a graphic representation of a tile from `PICTS/SCENERY.PCK`.
-Graphical tiles are 40x40 pixels.
+
+_Note_ †: Tile ID `0x00` is visually identical to tile ID `0x80` (both are plain grass), but it is the only tile whose highest bit (bit 7 of the second byte) is unset. All other tile IDs have bit 7 set (i.e., values 0x80–0xFF).
