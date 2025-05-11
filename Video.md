@@ -16,7 +16,9 @@
 [0/3947:0012] VgaBios INT 10 00 SetVideoMode - mode 0E, Legacy
 ```
 
-## Palette
+## Color Palette
+
+16 colors (0..15)
 
 There is a different palette for:
 
