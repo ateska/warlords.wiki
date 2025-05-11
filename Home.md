@@ -1,1 +1,1 @@
-Welcome to the warlords wiki!
+# Welcome to the Warlords wiki!
