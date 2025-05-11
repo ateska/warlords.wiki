@@ -20,6 +20,10 @@ The tool must be cloned locally and compiled by `dotnet` (`dotnet build`).
 Execution:
 
 ```
-Spice86/src/Spice86/bin/Debug/net8.0/Spice86 --Debug --AudioEngine Dummy -e /Applications/Warlords.app/Contents/Resources/game/WARLORDS.EXE --InitializeDOS --VerboseLogs
+Spice86/src/Spice86/bin/Debug/net8.0/Spice86 \
+    --Debug \
+    --AudioEngine Dummy \
+    --InitializeDOS \
+    --VerboseLogs \
+    -e /Applications/Warlords.app/Contents/Resources/game/WARLORDS.EXE
 ```
-
