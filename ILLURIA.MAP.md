@@ -18,3 +18,17 @@ Once cropped from its decorative border, the dimensions of this bitmap are:
 *  Height: 156 pixels (1:1 ratio with tile rows)
 
 This image serves as the strategic view of the game map used during gameplay.
+
+
+## Tile
+
+```
+  8   7   6   5   4   3   2   1
++---+---+---+---+---+---+---+---+
+|   |   |   |   |   |   |   |   |  1st byte
++---+---+---+---+---+---+---+---+
+| 1*|       Tile Id             |  2nd byte
++---+---+---+---+---+---+---+---+
+```
+
+_Note_: Tile ID `0x00` is apparently  equal to Tile ID `0x80`, both being plain grass. The `0x00` tile is the only tile with 8th bit of 2nd byte set to 0.
