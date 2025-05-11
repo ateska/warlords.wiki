@@ -5,7 +5,7 @@
 * Colors: 16 (palette)
 * Palette: RGB 0..63 each color component
 
-![VGA Planar mode illustration](https://scalibq.wordpress.com/wp-content/uploads/2011/11/fujifigure2.jpg)
+![VGA Planar mode](https://github.com/user-attachments/assets/1726bf26-ed15-4946-95f1-7975ef6dbccc)
 
 
 ## Initialization
