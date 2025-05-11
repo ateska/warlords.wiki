@@ -1,9 +1,7 @@
 # Video subsystem of Warlords
 
-00072 { 0x00E  ,
-
-* Mode: 0x00E / `M_EGA `
-* Resolution: 640 ,200
+* Mode: 0x00E / `M_EGA`
+* Resolution: 640x200
 * Colors: 16 (palette)
 * Palette: RGB 0..63 each color
 * Planar
