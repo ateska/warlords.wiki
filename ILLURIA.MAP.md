@@ -27,8 +27,11 @@ This image serves as the strategic view of the game map used during gameplay.
 +---+---+---+---+---+---+---+---+
 |   |   |   |   |   |   |   |   |  1st byte
 +---+---+---+---+---+---+---+---+
-| 1†|       Tile Id             |  2nd byte
+| 1†|       Tile Id             |  2nd byte, contains a tile ID
 +---+---+---+---+---+---+---+---+
 ```
 
 _Note_ †: Tile ID `0x00` is apparently  equal to Tile ID `0x80`, both being plain grass. The `0x00` tile is the only tile with 8th bit of 2nd byte set to 0.
+
+Tile ID can be directly mapped to a graphic representation of a tile from `PICTS/SCENERY.PCK`.
+Tile are 40x40 pixels.
