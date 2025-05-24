@@ -3,11 +3,11 @@
 The game map of Warlords is stored in the file `ILLURIA.MAP`.
 
 * It is an uncompressed, raw tile map.
-* The map dimensions are **156 tiles high** by ****109 tiles wide****.
+* The map dimensions are ****109 tiles wide**** by **156 tiles high**.
 * Each tile is represented by a **16-bit integer**.
 * The file contains no header or footer; it consists purely of tile data.
 
-This layout results in a total of 156 × 109 = 17,004 tiles, matching the file size of 34,008 bytes.
+This layout results in a total of 109 x 156  = 17,004 tiles, matching the file size of 34,008 bytes.
 
 ![ILLURIA](https://github.com/user-attachments/assets/c0ba3700-dd08-4617-98c3-3bce89aaa920)
 
@@ -20,7 +20,7 @@ Once cropped from its decorative border, the dimensions of this bitmap are:
 * Width: 218 pixels (109 tiles × 2)
 * Height: 156 pixels (1:1 ratio with tile rows)
 
-This image serves as the strategic view of the game map used during gameplay.
+This image serves as the strategic view (aka minimap) of the game used during gameplay.
 
 
 ## Tile Format
