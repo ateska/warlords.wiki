@@ -28,7 +28,7 @@ Structure:
 - offset 4, 1 byte: 0 (constant)
 - offset 5 , 20 bytes: name of the castle, right padded with `0x00`
 - offset 25, 1 byte: castle level (1..6)
-- offset 26, 1 byte: castle owner (0..7 for empires, 0x0f for Neutral)
+- offset 26, 1 byte: castle owner (0..7 for empires, `0x0f` for Neutral)
 - ...
 
 
