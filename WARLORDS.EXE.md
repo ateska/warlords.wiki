@@ -9,14 +9,14 @@ See:
 * https://github.com/mywave82/unlzexe
 
 1. Download `[UNLZEXE 16-bit]` and drop the `UNLZEXE.EXE` to the game directory, next to `WARLOARDS.EXE`.
-2. in DOSBox, execute `UNLZEXE.EXE WARLOARDS.EXE`
+2. in DOSBox, execute `UNLZEXE.EXE WARLOARDS.EXE` to decompress the file.
 
 
 # Resources
 
 ## Castles
 
-The list of castles is located at offset ~311857.
+The list of castles is located at offset ~311857 at decompressed `WARLOARDS.EXE`.
 Each entry is 100 bytes long.
 There are 80 castles.
 
