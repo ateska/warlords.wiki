@@ -10,3 +10,22 @@ See:
 
 1. Download `[UNLZEXE 16-bit]` and drop the `UNLZEXE.EXE` to the game directory, next to `WARLOARDS.EXE`.
 2. in DOSBox, execute `UNLZEXE.EXE WARLOARDS.EXE`
+
+
+# Resources
+
+## Castles
+
+The list of castles is located at offset ~311857, each entry is 100 bytes long.
+
+Structure:
+- offset 0, 1 byte: 0 (constant)
+- offset 1, 1 byte: position X on the map
+- offset 2, 1 byte: 0 (constant)
+- offset 3, 1 byte: position Y on the map
+- offset 4, 1 byte: 0 (constant)
+- offset 5 , 20 bytes: name of the castle, right padded with `0x00`
+- offset 25, 1 byte: castle level (1..6)
+- offset 26, 1 byte: castle owner (0..7 for empires, 0x0f for Neutral)
+
+
