@@ -16,7 +16,9 @@ See:
 
 ## Castles
 
-The list of castles is located at offset ~311857, each entry is 100 bytes long.
+The list of castles is located at offset ~311857.
+Each entry is 100 bytes long.
+There are 80 castles.
 
 Structure:
 - offset 0, 1 byte: 0 (constant)
@@ -27,5 +29,8 @@ Structure:
 - offset 5 , 20 bytes: name of the castle, right padded with `0x00`
 - offset 25, 1 byte: castle level (1..6)
 - offset 26, 1 byte: castle owner (0..7 for empires, 0x0f for Neutral)
+- ...
+
+
 
 
