@@ -1,5 +1,7 @@
 `PICTS/FANT.PCK` is a game font.
 
+Font size is 16 px wide and 18 px height.
+
 ## Convert to PNG
 
 The transparent color index is 3.
