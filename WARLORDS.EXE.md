@@ -32,5 +32,23 @@ Structure:
 - ...
 
 
+## Ruins etc.
+
+The list of castles is located at offset ~326342 at decompressed `WARLOARDS.EXE`.
+Each entry is 28 bytes long.
+There are 40 ruins/libraries/sages/healers.
+
+Structure:
+- offset 0, 1 byte: **position X** on the map
+- offset 1, 1 byte: 0 (constant)
+- offset 2, 1 byte: **position Y** on the map
+- offset 3, 1 byte: 0 (constant)
+- offset 4 , 20 bytes: **name of the object**, right padded with `0x00`
+- offset 24, 1 byte: **type** (1..4) 1: "Library", 2: "Sage", 3: "Healers", 4: "Ruin"
+- offset 25, 1 byte: 0 (constant)
+- offset 26, 1 byte: 0 (constant)
+- offset 27, 1 byte: 0 (constant)
+
+
 
 
