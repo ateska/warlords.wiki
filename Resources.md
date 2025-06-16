@@ -1,6 +1,6 @@
 # Awesome Warlords
 
-* https://github.com/wistful23/warlords - Java version
+* https://github.com/wistful23/warlords - Warlords Remake, Java version also for Android
 * https://github.com/mcelaney/warlords_clone - Elixir-based clone of an old PC game called Warlords, early-stage
 * https://github.com/TangibleDream/warlords - Ruby
 
